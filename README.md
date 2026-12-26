@@ -31,3 +31,12 @@ gh repo create santa-checkin-secretary --public --source . --push
 git remote add origin https://github.com/<you>/santa-checkin-secretary.git
 git push -u origin main
 ```
+
+## v2 (prize-polish)
+- Agent loop: plans 3 search prongs per wish, dedupes, scores leads
+  Nice/Naughty (prize/free/AI-allowed vs entry-fee/card/deposit=coal),
+  extracts prize amounts, returns a mission log + ranked Wish List.
+- Persistent filing cabinet on the Sprite (`/home/sprite/wishlist.json`):
+  past wishes + visitor counter survive restarts.
+- Preset mission chips, snowfall, marquee, rainbow — maximum ugly sweater.
+- Endpoints: `/api/mission?q=`, `/api/wishlist`, `/api/search?q=` (v1), `/healthz`.
