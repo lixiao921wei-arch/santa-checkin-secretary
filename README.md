@@ -11,6 +11,8 @@ for small cash contests & free API treats and writes your official Wish List.
   stay in the gateway, never on the Sprite. Find/refresh the gateway URL with
   `fly sprites connectors find tavily --json` and set `TAVILY_MCP_URL` if it changes.
 - **Cost:** $1 welcome credit, no card. The Sprite idles/pauses when unused.
+- **Live demo:** https://santa-checkin-secretary-calmr.sprites.app
+- **Launch post:** https://x.com/Lier60464716/status/2136671251406176369
 
 ## Run locally
 ```sh
